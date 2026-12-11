@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QuSense-IT — Distributed Quantum Sensing meets Information and Communication Theory | ISIT 2027 Workshop</title>
-<meta name="description" content="QuSense-IT: Distributed Quantum Sensing meets Information and Communication Theory, a Synergy of Quantum Advantages. Workshop at IEEE ISIT 2027, Sorrento, Italy, 27 June 2027.">
-<meta property="og:title" content="QuSense-IT — ISIT 2027 Workshop">
+<title>QuSense-IT — Distributed Quantum Sensing meets Information and Communication Theory | ISIT 2027 Satellite Workshop</title>
+<meta name="description" content="QuSense-IT: Distributed Quantum Sensing meets Information and Communication Theory, a Synergy of Quantum Advantages. Satellite workshop of IEEE ISIT 2027, Sorrento, Italy, 27 June 2027.">
+<meta property="og:title" content="QuSense-IT — ISIT 2027 Satellite Workshop">
 <meta property="og:description" content="Distributed Quantum Sensing meets Information and Communication Theory: a Synergy of Quantum Advantages. Sorrento, 27 June 2027.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -15,10 +15,11 @@
 
 <!--
   ===================================================================
-  HOW TO EDIT
-  * Every piece of text still to be decided is wrapped in
-    class="todo" and shows up highlighted in yellow on the page.
-    Search this file for  todo  to find them all.
+  HOW TO EDIT (see README.md for more)
+  * Change only the text between tags, i.e. what sits between a > and
+    the next < . Leave the tags themselves alone.
+  * Things still to fill in are marked with comments starting with
+    TODO. Search this file for  TODO  to find them all.
   * Sections are delimited by comments of the form  ==== SECTION ====
   * Never type two hyphens in a row inside a comment like this one:
     it breaks the comment.
@@ -30,6 +31,7 @@
     <a class="brand" href="#top">QuSense<span>-IT</span></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul id="nav-links" class="nav-links">
+      <li><a href="#news">News</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#themes">Themes</a></li>
       <li><a href="#programme">Programme</a></li>
@@ -45,13 +47,12 @@
 <!-- ==== HERO ==== -->
 <section class="hero">
   <div class="hero-inner">
-    <p class="kicker">Workshop at IEEE ISIT 2027</p>
+    <p class="kicker">Satellite workshop of <a href="https://2027.ieee-isit.org/">IEEE ISIT 2027</a></p>
     <h1>QuSense-IT</h1>
     <p class="subtitle">Distributed Quantum Sensing meets Information and Communication Theory:<br>a Synergy of Quantum Advantages</p>
     <dl class="facts">
       <div><dt>When</dt><dd>Sunday, 27 June 2027</dd></div>
       <div><dt>Where</dt><dd>Sorrento, Italy</dd></div>
-      <div><dt>Part of</dt><dd><a href="https://2027.ieee-isit.org/">IEEE ISIT 2027</a>, 27&nbsp;June&nbsp;–&nbsp;2&nbsp;July</dd></div>
     </dl>
     <div class="cta">
       <a class="btn primary" href="#programme">Programme</a>
@@ -64,58 +65,87 @@
   </svg>
 </section>
 
-<!-- ==== NEWS ==== (newest first; copy an <li> to add an item) -->
-<section class="news container" aria-label="News">
+<!-- ==== NEWS ==== (newest first; to add an item, copy a whole <li>...</li> line) -->
+<section id="news" class="news container">
+  <h2>News</h2>
   <ul>
-    <li><time datetime="2026-12">Dec 2026</time> QuSense-IT has been accepted as a workshop at ISIT 2027. Speakers, call for contributions and deadlines will be announced here.</li>
+    <li><time datetime="2026-12">Dec 2026</time> QuSense-IT has been accepted as a satellite workshop of ISIT 2027. Speakers, call for contributions and deadlines will be announced here.</li>
   </ul>
 </section>
 
 <!-- ==== ABOUT ==== -->
 <section id="about" class="container">
   <h2>About the workshop</h2>
-  <div class="two-col wide-left">
-    <div>
-      <p>Entangled, spatially distributed networks of clocks, interferometers and atomic probes can estimate global parameters with a precision no local strategy can match. Such networks pose the question: how much can a set of nodes learn, together, from a limited budget of entanglement, communication and measurements — and how much must each node reveal to the others?</p>
-      <p>Cast in this way, distributed quantum sensing is an information-theoretic problem whose outputs are estimation bounds, discrimination limits, resource trade-offs and privacy guarantees.</p>
-      <p>QuSense-IT brings the quantum metrology and quantum optics communities together with the ISIT communities on estimation, integrated sensing and communication (ISAC), quantum information theory and privacy. It is the first ISIT event dedicated to quantum sensing.</p>
-    </div>
-    <aside class="card format">
-      <h3>Format</h3>
-      <ul class="plain">
-        <li>Keynotes and invited talks</li>
-        <li>Contributed talks</li>
-        <li>Poster session with prize</li>
-        <li>Open-problems panel: what information theory can do for quantum sensing, and vice versa</li>
-      </ul>
-    </aside>
+  <div class="prose">
+    <p>Entangled, spatially distributed networks of clocks, interferometers and atomic probes can estimate global parameters with a precision no local strategy can match. Such networks pose the question: how much can a set of nodes learn, together, from a limited budget of entanglement, communication and measurements — and how much must each node reveal to the others?</p>
+    <p>Cast in this way, distributed quantum sensing is an information-theoretic problem whose outputs are estimation bounds, discrimination limits, resource trade-offs and privacy guarantees.</p>
+    <p>QuSense-IT brings the quantum metrology and quantum optics communities together with the ISIT communities on estimation, integrated sensing and communication (ISAC), quantum information theory and privacy, giving quantum sensing a dedicated forum at ISIT.</p>
   </div>
-  <p class="keywords"><strong>Keywords:</strong> quantum metrology · distributed quantum sensing · multiparameter estimation · quantum Fisher information · quantum hypothesis testing · integrated sensing and communication · private and covert estimation · quantum differential privacy · quantum networks</p>
 </section>
 
-<!-- ==== THEMES ==== -->
+<!-- ==== THEMES ==== (each keyword is one <li>...</li>; add, remove or reword freely) -->
 <section id="themes" class="container">
   <h2>Themes</h2>
+  <p class="muted">Contributions and participants are welcome from all of these areas.</p>
   <div class="grid themes">
     <article class="card theme">
-      <p class="num">i</p>
-      <h3>Bounds and resources</h3>
-      <p>When and how much entanglement helps under noise; multiparameter and multi-node bounds and their attainability; sequential vs parallel strategies; error-corrected metrology.</p>
+      <h3><span class="num">i</span> Bounds and resources</h3>
+      <p>What a network of sensors can learn, and at what cost.</p>
+      <ul class="chips">
+        <li>Quantum Fisher information</li>
+        <li>Quantum Cramér–Rao bounds</li>
+        <li>Multiparameter estimation</li>
+        <li>Heisenberg scaling</li>
+        <li>Entanglement as a resource</li>
+        <li>Metrology under noise</li>
+        <li>Attainability of bounds</li>
+        <li>Bayesian estimation</li>
+        <li>Sequential vs parallel strategies</li>
+        <li>Error-corrected metrology</li>
+      </ul>
     </article>
     <article class="card theme">
-      <p class="num">ii</p>
-      <h3>Networks and experiments</h3>
-      <p>Photonic and continuous-variable entangled networks, atomic arrays, loss and imperfect entanglement distribution.</p>
+      <h3><span class="num">ii</span> Networks and experiments</h3>
+      <p>Platforms and demonstrations of distributed quantum sensing.</p>
+      <ul class="chips">
+        <li>Photonic sensor networks</li>
+        <li>Continuous-variable entanglement</li>
+        <li>Squeezed light</li>
+        <li>Atomic arrays</li>
+        <li>Networks of clocks</li>
+        <li>Interferometer networks</li>
+        <li>Loss and decoherence</li>
+        <li>Entanglement distribution</li>
+        <li>Field demonstrations</li>
+      </ul>
     </article>
     <article class="card theme">
-      <p class="num">iii</p>
-      <h3>Private, secure and covert sensing</h3>
-      <p>Estimating a global function of local parameters while revealing nothing about them; privacy as a constraint on the quantum Fisher information matrix; quantum differential privacy; covert sensing, where the probe itself must stay undetectable.</p>
+      <h3><span class="num">iii</span> Private, secure and covert sensing</h3>
+      <p>Estimating a global quantity without revealing the local ones.</p>
+      <ul class="chips">
+        <li>Private parameter estimation</li>
+        <li>Secure distributed sensing</li>
+        <li>Covert sensing</li>
+        <li>Quantum differential privacy</li>
+        <li>Anonymous estimation</li>
+        <li>Cryptographic quantum metrology</li>
+        <li>Certification of sensor networks</li>
+        <li>Untrusted nodes and channels</li>
+      </ul>
     </article>
     <article class="card theme">
-      <p class="num">iv</p>
-      <h3>Sensing meets communication and learning</h3>
-      <p>Quantum ISAC, channel discrimination as sensing, Hamiltonian and channel learning.</p>
+      <h3><span class="num">iv</span> Sensing meets communication and learning</h3>
+      <p>Shared tools across sensing, communication and inference.</p>
+      <ul class="chips">
+        <li>Quantum ISAC</li>
+        <li>Joint communication and sensing</li>
+        <li>Capacity–distortion trade-offs</li>
+        <li>Channel discrimination</li>
+        <li>Quantum hypothesis testing</li>
+        <li>Hamiltonian learning</li>
+        <li>Channel learning</li>
+        <li>Estimation under communication constraints</li>
+      </ul>
     </article>
   </div>
 </section>
@@ -123,7 +153,7 @@
 <!-- ==== PROGRAMME ==== -->
 <section id="programme" class="container">
   <h2>Programme</h2>
-  <p class="muted">Tentative schedule, Sunday 27 June 2027; times are local (CEST). Speakers will be announced.</p>
+  <p class="muted">Preliminary schedule, Sunday 27 June 2027; times are local (CEST). Speakers will be announced.</p>
   <!-- One <tr> per slot. Use class="break" for coffee/lunch rows.
        To add a speaker to a slot:  <span class="who">Name (Affiliation)</span>  -->
   <table class="schedule">
@@ -137,7 +167,7 @@
       <tr><td class="time">13:30–14:05</td><td><strong>Keynote 1</strong> — Limits of networked quantum sensing</td></tr>
       <tr><td class="time">14:05–14:50</td><td><strong>Session A</strong> — Bounds and resources</td></tr>
       <tr><td class="time">14:50–15:35</td><td><strong>Session B</strong> — Private, secure and covert sensing</td></tr>
-      <tr><td class="time">15:35–16:20</td><td><strong>Contributed talks</strong> <span class="muted">(3 × 15 min, selected from submissions)</span></td></tr>
+      <tr><td class="time">15:35–16:20</td><td><strong>Contributed talks</strong></td></tr>
       <tr class="break"><td class="time">16:20–16:50</td><td>Coffee and poster session</td></tr>
       <tr><td class="time">16:50–17:35</td><td><strong>Session C</strong> — Sensing meets communication and learning</td></tr>
       <tr><td class="time">17:35–18:05</td><td><strong>Keynote 2</strong> — Quantum networks as sensing infrastructure</td></tr>
@@ -153,20 +183,23 @@
   <div class="two-col">
     <div class="card">
       <h3>What to submit</h3>
-      <ul class="plain">
-        <li><strong>2-page papers</strong>, with optional publication in IEEE Xplore.</li>
-        <li><strong>Posters</strong> based on an arXiv abstract, as customary in the physics community.</li>
-      </ul>
-      <p>Submissions on any of the workshop <a href="#themes">themes</a> are welcome. Three will be selected as contributed talks; the others are presented at the poster session, which carries a best-poster prize.</p>
+      <p>We invite contributions on any of the workshop <a href="#themes">themes</a>. Submissions should follow the ISIT paper format.</p>
+      <p>Some of the accepted contributions will be selected for contributed talks.</p>
     </div>
     <div class="card">
       <h3>Dates and submission</h3>
+      <!-- TODO: replace "to be announced" with the dates -->
       <ul class="plain">
-        <li>Submission deadline: <span class="todo">TBA</span></li>
-        <li>Notification: <span class="todo">TBA</span></li>
-        <li>Submission link: <span class="todo">TBA</span></li>
+        <li>Submission deadline: to be announced</li>
+        <li>Notification: to be announced</li>
       </ul>
-      <p><span class="todo">Early-career travel grants: add a line here once the budget is confirmed, or delete this note.</span></p>
+      <!-- TODO (EDAS): when the EDAS page exists, delete the next line and
+           remove the two lines marked EDAS-HIDDEN around the button,
+           after putting the real address in place of https://edas.info/ -->
+      <p>Submissions will be handled through EDAS; the link will be posted here.</p>
+      <!-- EDAS-HIDDEN (delete this line to show the button)
+      <p><a class="btn solid" href="https://edas.info/">Submit via EDAS</a></p>
+      EDAS-HIDDEN (delete this line too) -->
     </div>
   </div>
 </section>
@@ -177,12 +210,14 @@
   <div class="two-col">
     <div class="card">
       <h3>Venue</h3>
-      <p>The workshop takes place in Sorrento, Italy, at the ISIT 2027 venue <span class="todo">(room TBA)</span>.</p>
+      <!-- TODO: add the room when known -->
+      <p>The workshop takes place in Sorrento, Italy, at the ISIT 2027 venue. The room will be announced.</p>
       <p>Travel and accommodation information is on the <a href="https://2027.ieee-isit.org/">ISIT 2027 website</a>.</p>
     </div>
     <div class="card">
       <h3>Registration</h3>
-      <p>Registration is handled through <a href="https://2027.ieee-isit.org/registration">ISIT 2027 registration</a>. <span class="todo">Add workshop fee / workshop-only option once ISIT publishes it.</span></p>
+      <!-- TODO: add registration instructions and link when known -->
+      <p>Registration information will be posted here.</p>
     </div>
   </div>
 </section>
@@ -192,8 +227,8 @@
   <h2>Organizers</h2>
   <!-- To link a name to a homepage:  <h3><a href="https://...">Name</a></h3>  -->
   <div class="grid people compact">
-    <article class="person"><h3>Matteo Rosati</h3><p>Università Roma Tre <span class="tag">lead</span></p></article>
-    <article class="person"><h3>Marco Barbieri</h3><p>Università Roma Tre <span class="tag">lead</span></p></article>
+    <article class="person"><h3>Matteo Rosati</h3><p>Università Roma Tre</p></article>
+    <article class="person"><h3>Marco Barbieri</h3><p>Università Roma Tre</p></article>
     <article class="person"><h3>Andreas Winter</h3><p>University of Cologne</p></article>
     <article class="person"><h3>Masahito Hayashi</h3><p>CUHK-Shenzhen</p></article>
     <article class="person"><h3>Boulat Bash</h3><p>University of Arizona</p></article>
@@ -213,7 +248,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>QuSense-IT &middot; workshop at IEEE ISIT 2027, Sorrento, Italy</p>
+    <p>QuSense-IT &middot; satellite workshop of IEEE ISIT 2027, Sorrento, Italy</p>
     <p class="muted">This site sets no cookies and loads no external resources.</p>
   </div>
 </footer>

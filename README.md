@@ -1,4 +1,6 @@
-# QuSense-IT website (ISIT 2027 workshop)
+# QuSense-IT website (ISIT 2027 satellite workshop)
+
+Live at https://qusense-it.github.io/qusense-it/
 
 Plain static site: no build step, no frameworks, no external requests (no Google Fonts, no trackers), so no cookie banner is needed.
 
@@ -8,36 +10,51 @@ assets/style.css    layout and colours
 assets/favicon.svg  tab icon
 ```
 
-Preview locally by double-clicking `index.html`.
+## Replace files with a new version
 
-## Publish on GitHub Pages
+1. On the repository page click **Add file** → **Upload files**.
+2. Drag in `index.html`, `README.md` and the `assets` folder (the contents of the unzipped folder, not the folder itself).
+3. Click **Commit changes**. Files with the same name are overwritten; the live site updates in about a minute.
 
-1. **Create the repository.** On github.com click **+** (top right) → **New repository**. Name it `qusense-it`, set it to **Public**, and do **not** tick "Add a README" (this folder already has one). Click **Create repository**.
-2. **Upload the files.** On the empty repository page click **uploading an existing file**. Drag `index.html`, `README.md` and the whole `assets` folder into the browser window: drag the *contents* of this folder, not the folder itself, so that `index.html` sits at the top level of the repository. Click **Commit changes**.
-3. **Turn on Pages.** In the repository go to **Settings** → **Pages** (left sidebar). Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose branch **main** and folder **/ (root)**, then **Save**.
-4. **Wait about a minute** and reload the Pages settings page. It shows the address, `https://YOUR-USERNAME.github.io/qusense-it/`. Send this to the ISIT workshop chairs.
+This replaces the whole file, so any edit made directly on GitHub in the meantime is lost unless it is also in the new file.
 
-If the page shows without colours or layout, `assets/style.css` is not where it should be: check that the repository has an `assets` folder containing `style.css`.
+## Make a small edit on GitHub
 
-## Edit the site
+1. Click `index.html` in the repository, then the **pencil icon** (top right of the file).
+2. Find the text with Ctrl+F (Cmd+F on Mac), change it, and click **Commit changes** (twice: the second one confirms).
+3. Wait about a minute and reload the site. If nothing changed, force a reload with Ctrl+F5 (Cmd+Shift+R on Mac).
 
-1. In the repository, click `index.html`, then the **pencil icon** (top right of the file).
-2. Make the change and click **Commit changes**. The live site updates in about a minute.
+To undo: **Commits** (clock icon above the file list) shows every change; open `index.html` at an earlier commit, copy its text and paste it back, or ask whoever made the change.
 
-What to look for in `index.html`:
+### Three rules that avoid almost every problem
 
-- **Things still to fill in** are tagged `class="todo"` and appear highlighted in yellow on the page. Search the file for `todo`.
-- **Sections** are marked with `==== NAME ====` comments (HERO, NEWS, ABOUT, THEMES, PROGRAMME, CALL FOR CONTRIBUTIONS, VENUE & REGISTRATION, ORGANIZERS, CONTACT).
-- **News:** copy the `<li>` line in the NEWS section and put the newest on top.
-- **Speakers in the programme:** add `<span class="who">Name (Affiliation)</span>` after the session title in its row.
-- **Morning tutorial:** its rows are already in the PROGRAMME table, hidden inside a comment. To show them, delete the two lines marked `MORNING TUTORIAL` and `END-HIDDEN`.
-- **Organizer homepages:** `<h3><a href="https://...">Name</a></h3>`.
+- **Edit only the text between tags.** A tag is anything inside `<` and `>`. In `<li>Covert sensing</li>` you may change `Covert sensing` and nothing else.
+- **Every opening tag has a closing one** (`<li>` … `</li>`, `<p>` … `</p>`). To add an item, copy a whole line including both tags; to remove one, delete the whole line.
+- **Write `&amp;` for an ampersand** in text (as in `Venue &amp; registration`). Accented letters and dashes can be typed normally.
+
+### Where things are
+
+Sections are marked with comments like `<!-- ==== NEWS ==== -->`. Things still to fill in are marked with comments starting with `TODO`: search for `TODO`.
+
+| To do this | Do this |
+|---|---|
+| Add a news item | In NEWS, copy the `<li><time …>…</li>` line, paste it above the existing one, change date and text |
+| Add or remove a theme keyword | In THEMES, add or delete a `<li>Keyword</li>` line |
+| Change a time or session title | In PROGRAMME, edit the text in that `<tr>` line |
+| Add a speaker to a session | Add `<span class="who">Name (Affiliation)</span>` after the session title, before `</td>` |
+| Show the morning tutorial | In PROGRAMME, delete the two lines marked `MORNING TUTORIAL` and `END-HIDDEN` |
+| Set the deadlines | In CALL FOR CONTRIBUTIONS, replace `to be announced` |
+| Add the EDAS link | In CALL FOR CONTRIBUTIONS, put the address in place of `https://edas.info/`, delete the two `EDAS-HIDDEN` lines, and delete the "link will be posted here" sentence |
+| Add a link anywhere | `<a href="https://address">visible text</a>` |
+| Link an organizer's homepage | `<h3><a href="https://address">Name</a></h3>` |
+| Make text bold | `<strong>text</strong>` |
+
+Comments (`<!-- like this -->`) are not shown on the page. Never type two hyphens in a row inside one.
 
 ## Let co-organizers edit
 
-**Settings** → **Collaborators** → **Add people**, and enter their GitHub usernames. They can then edit from the browser as above. Every change is recorded under the **Commits** link, and any version can be restored.
+In the organization: **People** → **Invite member**. Or per repository: **Settings** → **Collaborators and teams** → **Add people**.
 
-## Optional
+## Optional: shorter address
 
-- **Neutral address.** Create a free GitHub organization named e.g. `qusense-it` and make the repository there with the name `qusense-it.github.io`: the site is then at `https://qusense-it.github.io/`.
-- **Custom domain.** Buy a domain (about €10 a year) and enter it under **Settings** → **Pages** → **Custom domain**.
+Renaming the repository to `qusense-it.github.io` (**Settings** → **General** → **Repository name**) moves the site to `https://qusense-it.github.io/`. The current address then stops working, so do it before the link is circulated.

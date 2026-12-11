@@ -120,9 +120,9 @@ h3 { font-size: 1.15rem; margin: 0 0 .5rem; }
 .keywords { margin: 1.6rem 0 0; font-size: .92rem; color: var(--muted); }
 .keywords strong { color: var(--sea); }
 .themes { grid-template-columns: 1fr 1fr; }
-.theme { position: relative; padding-left: 4rem; }
-.theme .num { position: absolute; left: 1.3rem; top: 1.15rem; margin: 0; font: italic 700 1.7rem var(--serif); color: var(--lemon); }
-.theme p { color: var(--muted); font-size: .96rem; margin: 0; }
+.theme h3 { margin-bottom: .35rem; }
+.theme .num { display: inline-block; min-width: 1.6em; font: italic 700 1.25em var(--serif); color: #d9a521; }
+.theme p { color: var(--muted); font-size: .96rem; margin: 0 0 .9rem; }
 .tag { display: inline-block; margin-left: .3rem; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--sea); background: #fdf1d3; padding: .05rem .4rem; border-radius: 4px; vertical-align: 1px; }
 .small { font-size: .9rem; }
 .schedule .who { display: block; color: var(--muted); font-size: .93rem; }
@@ -132,5 +132,13 @@ h3 { font-size: 1.15rem; margin: 0 0 .5rem; }
   .schedule .time { width: 6.2rem; white-space: normal; }
 }
 
-/* ---------- Draft markers (yellow highlight on class="todo") ---------- */
-.todo { background: #fff3a6; color: #6b5200 !important; outline: 1px dashed #d4a800; border-radius: 3px; padding: 0 .2em; }
+/* ---------- Additions: news header, prose width, keyword chips, buttons ---------- */
+.kicker a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.kicker a:hover { color: #fff; }
+.prose { max-width: 47rem; }
+.prose p:first-child { margin-top: 0; }
+#themes > .muted { margin-top: -.4rem; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.chips li { background: var(--sky); color: var(--sea); font-size: .86rem; line-height: 1.3; padding: .28rem .7rem; border-radius: 999px; }
+.btn.solid { background: var(--sea); border-color: var(--sea); color: #fff; }
+.btn.solid:hover { background: var(--sea-2); color: #fff; }
